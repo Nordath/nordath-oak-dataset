@@ -1,0 +1,9 @@
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.pdf binary
+*.mp4 binary
+*.wav binary
+*.csv text eol=lf
+*.txt text eol=lf
