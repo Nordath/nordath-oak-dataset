@@ -24,7 +24,7 @@
 
 ## About The Project
 
-**nordath-oak-dataset** is the annotated dataset used to test the [Oak](https://github.com/Nordath/nordath-oak) tool.
+**nordath-oak-dataset** is the annotated dataset used to test the Oak tool.
 
 ### Built With
 * [![Wikimedia Commons](https://img.shields.io/badge/Wikimedia_Commons-006699?logo=wikimediacommons&logoColor=white)](https://commons.wikimedia.org/)
