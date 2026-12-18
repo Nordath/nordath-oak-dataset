@@ -1,6 +1,7 @@
 *.jpg binary
 *.jpeg binary
 *.png binary
+*.svg text eol=lf
 *.webp binary
 *.pdf binary
 *.mp4 binary

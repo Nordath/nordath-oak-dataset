@@ -3,8 +3,8 @@
 <br />
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/nordath-icon-white.png">
-    <img src="assets/nordath-icon-black.png" alt="nordath-oak-dataset" width="140">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/nordath-logo-white.svg">
+    <img src="assets/nordath-logo-black.svg" alt="Nordath" width="220">
   </picture>
   <h3 align="center">nordath-oak-dataset</h3>
   <p align="center">Annotated test files for Oak: images, text, video and audio with their expected result.</p>
