@@ -107,6 +107,7 @@ SHA256SUMS          fingerprint of every file
 
 ## License
 
-Each file keeps its source's licence, listed in `index.csv`; files made by Nordath and the annotations are proprietary. See [LICENSE](LICENSE).
+The files made by Nordath, the index and the annotations are free software under the [GNU General Public License v3.0](LICENSE).
+Every other file keeps its source's licence, listed in `index.csv`; see [LICENSES.md](LICENSES.md).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
