@@ -2,4 +2,5 @@
 # Every file must match SHA256SUMS before it is pushed (do not skip with --no-verify).
 set -uo pipefail
 cd "$(git rev-parse --show-toplevel)"
+.githooks/main-only || exit 1
 sha256sum --quiet -c SHA256SUMS || { echo "pre-push: SHA256SUMS does not match the files, nothing was pushed." >&2; exit 1; }
