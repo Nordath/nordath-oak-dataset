@@ -8,3 +8,4 @@
 *.wav binary
 *.csv text eol=lf
 *.txt text eol=lf
+*.flac binary

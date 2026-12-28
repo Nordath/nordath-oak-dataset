@@ -33,7 +33,7 @@
 
 ### Prerequisites
 * SSH access to GitHub (`git@github.com:Nordath/...`)
-* About 850 MB of free space (files and git history)
+* About 1.3 GB of free space (files and git history)
 
 ### Installation
 ```sh
@@ -70,7 +70,7 @@ Every file sits at `<media>/<label>/<file>`.
 | `path` | Path of the file in this repository |
 | `media` | `image`, `text`, `video` or `audio` |
 | `label` | One of the labels above |
-| `origin` | `commons`, `c2pa-testfiles`, `wikipedia`, `wikinews`, `gemini`, `derived` (made from Commons files) or `nordath` |
+| `origin` | `commons`, `c2pa-testfiles`, `wikipedia`, `wikinews`, `gemini`, `derived` (made from Commons files), `rapidata`, `pd12m`, `sa-v`, `fleurs`, `huggingface` (published collections, named in `source`) or `nordath` |
 | `expected` | What Oak should find |
 | `true_area` | Where the change is, when known: `x y width height` as fractions of the image, origin at the top left; for video and audio, a time range in seconds (`4.0-7.0 s`) |
 | `source` | Original page (several joined by `+` for a derived file) |
@@ -82,8 +82,8 @@ Every file sits at `<media>/<label>/<file>`.
 ## Repository Layout
 ```
 images/
-  authentic/         15  real photos, including recompressed, converted and screenshot copies
-  ai-generated/      15  AI images, including recompressed ones and one with fake EXIF
+  authentic/         99  real photos, including recompressed, converted and screenshot copies
+  ai-generated/      85  AI images, including recompressed ones and one with fake EXIF
   ai-edited/         14  real photos with an AI-generated or AI-filled part
   edited/            14  documented photomontages and fabricated edits with known area
   miscaptioned/      13  fake social posts with a real photo and a false caption
@@ -94,12 +94,12 @@ text/
   ai-generated/      13  texts written by a language model
   fabricated/        13  invented documents (fictional organisations, figures and quotes)
 video/
-  authentic/         13  real footage
-  ai-generated/      13  videos from Sora, Veo, Hailuo and other models
+  authentic/         37  real footage
+  ai-generated/      33  videos from Sora, Veo, Hailuo and other models
   ai-edited/         12  real footage with an AI shot inserted
 audio/
-  authentic/         14  real voice recordings (speeches, interviews, readings)
-  ai-generated/      13  synthetic voices and AI-generated songs
+  authentic/         50  real voice recordings (speeches, interviews, readings)
+  ai-generated/      49  synthetic voices and AI-generated songs
   ai-edited/         13  real recordings with an AI voice passage inserted
 index.csv           expected result, true area, source and licence of every file
 SHA256SUMS          fingerprint of every file
